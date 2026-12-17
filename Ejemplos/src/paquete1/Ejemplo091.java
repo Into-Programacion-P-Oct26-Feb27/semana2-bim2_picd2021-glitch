@@ -24,7 +24,7 @@ public class Ejemplo091 {
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
         String[] carreras = {"Medicina", "Arquitectura", "Computacion",
             "Enfermeria","Ingenieria civil"};
-        String[] ciclo = {"1","","4", "5", "3"};
+        String[] ciclo = {"1","8","4", "5", "3"};
         
         String mensajeFinal = ""; // variable que acumula un reporte final
         // Se hace uso del ciclo repetitivo for para recorrer los arreglos
